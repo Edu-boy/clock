@@ -3,7 +3,7 @@ body{
     display: flex;
     justify-content: center;
     align-items: center;
-    background-image: url(./download.jpeg);
+    background-image: url(./387606063_be63334fd8_h.jpg);
     background-repeat: no-repeat;
     background-position: center;
     background-size: cover;
@@ -14,13 +14,20 @@ body{
     display: flex;
     justify-content: center;
     align-items: center;
+    width: 100%;
+    text-align: center;
 }
 
 #clock{
     font-size: 10em;
     font-family: monospace;
     font-weight: bold;
-    color: blue;
+    color: white;
     background-color: hsla(0, 0%, 100%, 0.1);
     backdrop-filter: blur(5px);
+    width: 100%;
+}
+
+#hrs::after{
+    content: 'HOURS';
 }
